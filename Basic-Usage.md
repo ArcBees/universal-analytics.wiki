@@ -1,5 +1,12 @@
 Inject Analytics into the class you want to track events from.
 
+```
+@Inject
+MyConstructor(Analytics analytics) {
+  this.analytics = analytics;
+}
+```
+
 **REMEMBER TO CALL go()**
 
 Analytics uses a version of the builder pattern where you call the type of tracking method you want, then chain the options you need to the call followed by go().
