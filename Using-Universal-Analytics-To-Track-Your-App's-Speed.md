@@ -17,7 +17,7 @@ You can also log the timing in your console if you want to check the speed of th
 analytics.endTimingEvent("MyCategory", "MyVariableName").goAndLog(Level.INFO);
 ```
 
-## Timing Event in your dashboard:
+## What it looks like in your dashboard:
 
 You can find the events you're tracking under Behavior > Site Speed > User Timings:
 
