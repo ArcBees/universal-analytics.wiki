@@ -1,6 +1,6 @@
 Inject Analytics into the class you want to track events from.
 
-###REMEMBER TO CALL GO()
+**REMEMBER TO CALL GO()**
 
 Analytics uses a version of the builder pattern where you call the type of tracking method you want, then chain the options you need to the call followed by go().
 
